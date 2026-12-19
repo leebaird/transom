@@ -172,7 +172,7 @@ make pie-check      # after a snapshot: every binary in dist/ is position indepe
 
 `make lint` and `make fmt-check` need [golangci-lint](https://golangci-lint.run) v2. `make snapshot` and `make release-check` need [GoReleaser](https://goreleaser.com) v2. `make vulncheck` downloads govulncheck. `make pkg-darwin-arm64 VERSION=1.2.3` builds the macOS installer and runs only on macOS, because it calls `pkgbuild`.
 
-GitHub Actions runs lint, build, tests, and a snapshot packaging build on every push to `master` and every pull request, and govulncheck on those and weekly. Dependabot groups GitHub Actions and Go module updates into one pull request.
+GitHub Actions runs lint, build, tests, and a snapshot packaging build on every push to `main` and every pull request, and govulncheck on those and weekly. Dependabot groups GitHub Actions and Go module updates into one pull request.
 
 Pushing a `v*` tag runs the release workflow. It builds the macOS installer on a macOS runner, then GoReleaser publishes it with the archives, the Linux packages, and `checksums.txt`.
 
